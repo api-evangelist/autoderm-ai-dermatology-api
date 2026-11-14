@@ -37,7 +37,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://autoderm.ai/wp-content/uploads/2026/05/autoderm-logo.svg
 created: '2026-08-07'
@@ -255,6 +255,20 @@ common:
   url: agentic-access/autoderm-ai-dermatology-api-agentic-access.yml
 - type: DomainSecurity
   url: security/autoderm-ai-dermatology-api-domain-security.yml
+- type: UsageTerms
+  url: terms/autoderm-ai-dermatology-api-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/autoderm-ai-dermatology-api-privacy-policy.yml
+- type: DeprecationSchedule
+  url: deprecation/autoderm-ai-dermatology-api-deprecation-policy.yml
+- type: Attestations
+  url: compliance/autoderm-ai-dermatology-api-compliance.yml
+- type: Eligibility
+  url: eligibility/autoderm-ai-dermatology-api-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/autoderm-ai-dermatology-api-ai-preferences.yml
+- type: DataLicense
+  url: data-license/autoderm-ai-dermatology-api-data-license.yml
 x-enrichment:
   date: '2026-08-09'
   status: enriched

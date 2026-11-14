@@ -5,10 +5,19 @@ artifacts:
   agentic-access/autoderm-ai-dermatology-api-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/autoderm-ai-dermatology-api-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/autoderm-ai-dermatology-api-authentication.yml:
     method: searched
     evidence: declared in the artifact
   capabilities/autoderm-ai-dermatology-api-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   collections/autoderm-ai-dermatology-api-device-api.opencollection.json:
@@ -35,14 +44,26 @@ artifacts:
   collections/autoderm-ai-dermatology-api-utils-api.postman_collection.json:
     method: derived
     evidence: openapi/autoderm-ai-dermatology-api-utils-api
+  compliance/autoderm-ai-dermatology-api-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/autoderm-ai-dermatology-api-conformance.yml:
     method: searched
     evidence: declared in the artifact
   conventions/autoderm-ai-dermatology-api-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/autoderm-ai-dermatology-api-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/autoderm-ai-dermatology-api-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  deprecation/autoderm-ai-dermatology-api-deprecation-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/autoderm-ai-dermatology-api-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/autoderm-ai-dermatology-api-problem-types.yml:
     method: derived
@@ -69,6 +90,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-02.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   json-schema/autoderm-ai-dermatology-api-AgeModelResponse.json:
@@ -128,7 +155,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -194,6 +221,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/autoderm-ai-dermatology-api-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -241,6 +271,9 @@ artifacts:
   plans/autoderm-ai-dermatology-api-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/autoderm-ai-dermatology-api-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/autoderm-ai-dermatology-api-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -264,6 +297,9 @@ artifacts:
     evidence: declared in the artifact
   sla/autoderm-ai-dermatology-api-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/autoderm-ai-dermatology-api-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/autoderm-ai-dermatology-api-well-known.yml:
     method: unknown
