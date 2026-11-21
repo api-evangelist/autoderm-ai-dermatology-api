@@ -1,3 +1,4 @@
+aid: autoderm-ai-dermatology-api
 name: Autoderm – AI Dermatology API
 description: >-
   Autoderm is a white-label REST API for AI-assisted analysis of dermatological images, operated as a
@@ -37,7 +38,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://autoderm.ai/wp-content/uploads/2026/05/autoderm-logo.svg
 created: '2026-08-07'
